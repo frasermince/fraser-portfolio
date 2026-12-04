@@ -28,9 +28,9 @@ export default () => {
             research with the Cohere For AI community.
           </p>
           <p>
-            In my free time, I am deeply interested in the fields of politics,
-            economics, and urbanism. I enjoy running and staying active. Reading
-            fiction and non-fiction literature is one of my favorite pastimes.
+            When I&apos;m not doing research, I&apos;m usually out running,
+            reading (a mix of fiction and nonfiction), or going down rabbit
+            holes in politics, economics, and urbanism.
           </p>
         </Header>
       </Wrapper>
