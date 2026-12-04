@@ -1,10 +1,8 @@
 import SEO from "components/common/SEO";
 import Intro from "components/landing/Intro";
-import Projects from "components/landing/Projects";
-import Interests from "components/landing/Interests";
-import Contact from "components/landing/Contact";
+import Research from "components/landing/Research";
+import ResearchInterests from "components/landing/ResearchInterests";
 import About from "components/landing/About";
-import Experience from "components/landing/Experience";
 import Footer from "components/theme/Footer";
 import Layout from "components/common/Layout";
 
@@ -18,10 +16,8 @@ const IndexPage: React.FC<PageProps> = () => {
       <SEO />
       <Intro />
       <About />
-      <Experience />
-      <Projects />
-      <Interests />
-      <Contact />
+      <Research />
+      <ResearchInterests />
       <Footer />
     </Layout>
   );
@@ -29,4 +25,4 @@ const IndexPage: React.FC<PageProps> = () => {
 
 export default IndexPage;
 
-export const Head: HeadFC = () => <title>Home Page</title>;
+export const Head: HeadFC = () => <title>Fraser Mince</title>;

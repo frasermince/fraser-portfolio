@@ -1,22 +1,32 @@
 import styled from "styled-components";
+import colors from "tokens/colors";
 
 const Card = styled.div`
-  padding-top: 1rem;
-  padding-bottom: 1rem;
-  padding-left: 1rem;
-  padding-right: 1rem;
-  background: #fff;
+  padding: 1.5rem;
+  background: ${colors.surface};
   width: 100%;
   overflow: hidden;
-  box-shadow: 0 1px 6px 0 rgba(0, 0, 0, 0.11);
+  border: 1px solid ${colors.border};
+  border-radius: 10px;
+  box-shadow: 0 2px 10px rgba(31, 45, 61, 0.04);
   text-decoration: none;
+  color: ${colors.muted};
+  line-height: 1.6;
+  overflow-wrap: anywhere;
 
   h4 {
-    color: #212121;
+    color: ${colors.ink};
+    font-size: 1.2rem;
+    line-height: 1.3;
+    margin-bottom: 0.6rem;
+    transition: color 0.15s ease;
   }
 
   p {
-    color: #707070;
+    color: ${colors.muted};
+    font-size: 0.96rem;
+    line-height: 1.6;
+    margin-bottom: 0.65rem;
   }
 `;
 

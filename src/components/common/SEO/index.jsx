@@ -7,11 +7,7 @@ import {
   social,
   defaultTitle,
   socialLinks,
-  address,
-  contact,
   legalName,
-  foundingDate,
-  logo
 } from "data";
 
 const SEO = ({
@@ -19,39 +15,18 @@ const SEO = ({
   description = defaultDescription,
   location = ""
 }) => {
-  const structuredDataOrganization = `{ 
-		"@context": "http://schema.org",
-		"@type": "Organization",
-		"legalName": "${legalName}",
-		"url": "${url}",
-		"logo": "${logo}",
-		"foundingDate": "${foundingDate}",
-		"founders": [{
-			"@type": "Person",
-			"name": "${legalName}"
-		}],
-		"contactPoint": [{
-			"@type": "ContactPoint",
-			"email": "${contact.email}",
-			"telephone": "${contact.phone}",
-			"contactType": "customer service"
-		}],
-		"address": {
-			"@type": "PostalAddress",
-			"addressLocality": "${address.city}",
-			"addressRegion": "${address.region}",
-			"addressCountry": "${address.country}",
-			"postalCode": "${address.zipCode}"
-		},
-		"sameAs": [
-			"${socialLinks.twitter}",
-			"${socialLinks.google}",
-			"${socialLinks.youtube}",
-			"${socialLinks.linkedin}",
-			"${socialLinks.instagram}",
-			"${socialLinks.github}"
-		]
-  	}`;
+  const structuredDataPerson = JSON.stringify({
+    "@context": "https://schema.org",
+    "@type": "Person",
+    name: legalName,
+    url,
+    jobTitle: "PhD Student",
+    affiliation: {
+      "@type": "CollegeOrUniversity",
+      name: "University of Massachusetts Amherst",
+    },
+    sameAs: Object.values(socialLinks),
+  });
 
   return (
     <Helmet>
@@ -63,7 +38,6 @@ const SEO = ({
       <meta property="og:title" content={title} />
       <meta property="og:description" content={description} />
       <meta property="og:image" content={Thumbnail} />
-      <meta property="fb:app_id" content={social.facebook} />
 
       <meta name="twitter:card" content="summary" />
       <meta name="twitter:creator" content={socialLinks.twitter} />
@@ -71,8 +45,7 @@ const SEO = ({
       <meta name="twitter:title" content={title} />
       <meta name="twitter:description" content={description} />
       <meta name="twitter:image:src" content={Thumbnail} />
-      <script type="application/ld+json">{structuredDataOrganization}</script>
-      <link rel="publisher" href={socialLinks.google} />
+      <script type="application/ld+json">{structuredDataPerson}</script>
       <title>{title}</title>
       <html lang="en" dir="ltr" />
     </Helmet>

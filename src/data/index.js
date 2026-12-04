@@ -1,34 +1,18 @@
 module.exports = {
   defaultTitle: "Fraser Mince",
-  logo: "https://gatsby-theme-portfolio.smakosh.com/favicon/favicon-512.png",
   author: "Fraser Mince",
-  url: "https://gatsby-theme-portfolio.smakosh.com",
+  url: "https://frasermince.com",
   legalName: "Fraser Mince",
+  email: "frasermince@gmail.com",
   defaultDescription:
-    "I’m Fraser and I’m a fullstack engineer and an aspiring ML Researcher",
+    "I'm Fraser, a Computer Science PhD student at UMass Amherst researching reinforcement learning in the SCALAR Lab.",
   socialLinks: {
     twitter: "http://www.twitter.com/fraser_mince",
+    scholar: "https://scholar.google.com/citations?user=CD1GvmIAAAAJ",
     github: "https://github.com/frasermince",
-    linkedin: "https://www.linkedin.com/in/ismail-ghallou-630149122/",
     instagram: "https://instagram.com/frasermince",
   },
-  googleAnalyticsID: "UA-88875900-7",
-  themeColor: "#6b63ff",
-  backgroundColor: "#6b63ff",
   social: {
-    facebook: "appId",
     twitter: "@fraser_mince",
   },
-  address: {
-    city: "City",
-    region: "Region",
-    country: "Country",
-    zipCode: "ZipCode",
-  },
-  contact: {
-    email: "email",
-    phone: "phone number",
-  },
-  foundingDate: "2022",
-  recaptcha_key: "6LfJZDwkAAAAAPxTTncNMImOLzrrmcRWFTdVbx8e",
 };

@@ -1,10 +1,11 @@
-import React from 'react'
-import { Global } from './styles'
-import './fonts.css'
+import React from "react";
+import { Global } from "./styles";
 
-export default ({ children }) => (
-	<>
-		<Global />
-		{children}
-	</>
-)
+const Layout = ({ children }) => (
+  <>
+    <Global />
+    {children}
+  </>
+);
+
+export default Layout;

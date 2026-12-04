@@ -1,9 +1,10 @@
 import styled from "styled-components";
+import colors from "tokens/colors";
 
 export const OuterContainer = styled.div`
   width: 100%;
-  border-top: 1px solid #ebeaeb;
-  margin-top: 5rem;
+  border-top: 1px solid ${colors.border};
+  margin-top: 2.5rem;
 `;
 
 const Container = styled.div`
