@@ -10,8 +10,6 @@ const config: GatsbyConfig = {
   // Learn more at: https://gatsby.dev/graphql-typegen
   graphqlTypegen: true,
   plugins: [
-    "gatsby-plugin-emotion",
-    // "gatsby-plugin-google-gtag",
     "gatsby-plugin-image",
     "gatsby-plugin-styled-components",
     "gatsby-plugin-sitemap",
@@ -21,7 +19,6 @@ const config: GatsbyConfig = {
         icon: "src/images/icon.png",
       },
     },
-    "gatsby-plugin-mdx",
     "gatsby-plugin-sharp",
     "gatsby-transformer-sharp",
     "gatsby-plugin-react-helmet",
@@ -59,8 +56,12 @@ const config: GatsbyConfig = {
         ],
         web: [
           {
-            name: `Montserrat`,
-            file: `https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700&display=swap`,
+            name: `Fraunces`,
+            file: `https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,500;0,9..144,600;0,9..144,700;1,9..144,400&display=swap`,
+          },
+          {
+            name: `Plus Jakarta Sans`,
+            file: `https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:ital,wght@0,400;0,500;0,600;0,700;1,400&display=swap`,
           },
         ],
       },
