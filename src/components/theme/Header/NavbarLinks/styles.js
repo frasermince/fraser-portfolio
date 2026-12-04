@@ -12,6 +12,7 @@ export const Wrapper = styled.div`
 
     &:hover {
       opacity: 1;
+      color: ${colors.primary};
       text-decoration: underline;
       text-underline-offset: 4px;
     }
